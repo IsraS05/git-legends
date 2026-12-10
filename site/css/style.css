@@ -6,7 +6,7 @@
   --text: #f4f1ff;
   --muted: #a9a3d6;
   --line: rgba(255, 255, 255, 0.12);
-  --neon-1: #ff4fd8;
+  --neon-1: #ffea4f;
   --neon-2: #4fd8ff;
   --neon-3: #ffd84f;
   --radius: 18px;
@@ -28,8 +28,16 @@ body {
   font-family: var(--font);
   color: var(--text);
   background:
-    radial-gradient(1200px 600px at 10% -10%, rgba(255, 79, 216, 0.18), transparent 60%),
-    radial-gradient(1000px 600px at 110% 10%, rgba(79, 216, 255, 0.16), transparent 60%),
+    radial-gradient(
+      1200px 600px at 10% -10%,
+      rgba(255, 79, 216, 0.18),
+      transparent 60%
+    ),
+    radial-gradient(
+      1000px 600px at 110% 10%,
+      rgba(79, 216, 255, 0.16),
+      transparent 60%
+    ),
     linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
   background-attachment: fixed;
 }
@@ -74,7 +82,12 @@ body::before {
   line-height: 1.05;
   font-weight: 900;
   letter-spacing: -0.02em;
-  background: linear-gradient(90deg, var(--neon-1), var(--neon-2), var(--neon-3));
+  background: linear-gradient(
+    90deg,
+    var(--neon-1),
+    var(--neon-2),
+    var(--neon-3)
+  );
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -197,8 +210,12 @@ body::before {
   padding: 16px;
   border-radius: var(--radius);
   border: 2px solid hsl(var(--hue) 60% 55% / 0.6);
-  background:
-    linear-gradient(160deg, hsl(var(--hue) 55% 22%), var(--surface) 55%, #120f2b);
+  background: linear-gradient(
+    160deg,
+    hsl(var(--hue) 55% 22%),
+    var(--surface) 55%,
+    #120f2b
+  );
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
   backface-visibility: hidden;
   overflow: hidden;
@@ -208,8 +225,11 @@ body::before {
   transform: rotateY(180deg);
   justify-content: center;
   gap: 4px;
-  background:
-    repeating-linear-gradient(45deg, hsl(var(--hue) 50% 18%) 0 12px, hsl(var(--hue) 50% 15%) 12px 24px);
+  background: repeating-linear-gradient(
+    45deg,
+    hsl(var(--hue) 50% 18%) 0 12px,
+    hsl(var(--hue) 50% 15%) 12px 24px
+  );
 }
 
 .card__top {
@@ -246,7 +266,11 @@ body::before {
   margin: 10px 0 8px;
   padding: 14px;
   border-radius: 12px;
-  background: radial-gradient(circle at 50% 40%, hsl(var(--hue) 70% 45% / 0.45), transparent 70%);
+  background: radial-gradient(
+    circle at 50% 40%,
+    hsl(var(--hue) 70% 45% / 0.45),
+    transparent 70%
+  );
 }
 
 .sprite {
@@ -305,7 +329,11 @@ body::before {
   inset: 0 auto 0 0;
   width: var(--value);
   border-radius: inherit;
-  background: linear-gradient(90deg, hsl(var(--hue) 80% 55%), hsl(calc(var(--hue) + 50) 90% 70%));
+  background: linear-gradient(
+    90deg,
+    hsl(var(--hue) 80% 55%),
+    hsl(calc(var(--hue) + 50) 90% 70%)
+  );
 }
 
 .stat-row__value {
@@ -338,17 +366,23 @@ body::before {
 
 .card--rare .card__face {
   border-color: var(--neon-2);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), 0 0 22px rgba(79, 216, 255, 0.35);
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.45),
+    0 0 22px rgba(79, 216, 255, 0.35);
 }
 
 .card--epique .card__face {
   border-color: var(--neon-1);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), 0 0 26px rgba(255, 79, 216, 0.45);
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.45),
+    0 0 26px rgba(255, 79, 216, 0.45);
 }
 
 .card--legendaire .card__face {
   border-color: var(--neon-3);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), 0 0 34px rgba(255, 216, 79, 0.55);
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.45),
+    0 0 34px rgba(255, 216, 79, 0.55);
 }
 
 .card--legendaire .card__rarity {
@@ -367,10 +401,25 @@ body::before {
   mix-blend-mode: color-dodge;
   opacity: 0.55;
   background:
-    radial-gradient(circle at var(--mx) var(--my), rgba(255, 255, 255, 0.55), transparent 45%),
-    linear-gradient(115deg, transparent 20%, rgba(255, 79, 216, 0.35) 40%, rgba(79, 216, 255, 0.35) 55%, rgba(255, 216, 79, 0.35) 70%, transparent 85%);
-  background-size: 100% 100%, 250% 250%;
-  background-position: center, var(--mx) var(--my);
+    radial-gradient(
+      circle at var(--mx) var(--my),
+      rgba(255, 255, 255, 0.55),
+      transparent 45%
+    ),
+    linear-gradient(
+      115deg,
+      transparent 20%,
+      rgba(255, 79, 216, 0.35) 40%,
+      rgba(79, 216, 255, 0.35) 55%,
+      rgba(255, 216, 79, 0.35) 70%,
+      transparent 85%
+    );
+  background-size:
+    100% 100%,
+    250% 250%;
+  background-position:
+    center,
+    var(--mx) var(--my);
 }
 
 /* Pied de page */
